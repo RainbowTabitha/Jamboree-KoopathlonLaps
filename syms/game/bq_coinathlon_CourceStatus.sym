@@ -1,0 +1,3 @@
+@game:200
+// ca::coin_athlon::CourceStatus::SetMaxLap(int)
+_ZN2ca11coin_athlon12CourceStatus9SetMaxLapEi
